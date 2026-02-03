@@ -1,0 +1,19 @@
+# Build outputs
+build/
+*.obj
+*.exe
+*.pdb
+*.ilk
+
+# Data files
+data/
+
+# IDE files
+.vs/
+*.suo
+*.user
+*.vcxproj.user
+
+# Temporary files
+*.tmp
+*.log
